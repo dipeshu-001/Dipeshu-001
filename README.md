@@ -23,9 +23,6 @@
 
 - 🚀 My hobbies are reading mangas, watching anime, drawing, web surfing (surface and dark), learning about open-source projects, and working on my own projects.
 
-<p align="center">
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Dipeshu-001&theme=blueberry&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-</p>
 
 ## Follow me on (❤️ω❤️)
 
