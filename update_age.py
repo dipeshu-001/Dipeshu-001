@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 # Date of birth: 5 March 2004
-DOB = date(2003, 3, 5)
+DOB = date(2004, 3, 5)
 
 today = date.today()
 age = today.year - DOB.year
